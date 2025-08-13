@@ -1,0 +1,23 @@
+/*
+ * Problem: 791A - Bear and Big Brother
+ * URL: https://codeforces.com/problemset/problem/791/A
+ * 
+ */
+
+import java.util.Scanner;
+
+public class CF791A_Bear_and_Big_Brother {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        sc.close();
+        int count = 0;
+        while (a<=b){
+            a=a*3;
+            b=b*2;
+            count++;
+        }
+        System.out.println(count);
+    }
+}
